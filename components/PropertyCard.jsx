@@ -18,7 +18,7 @@ const PropertyCard = ({ property }) => {
     <div className="rounded-xl shadow-md relative">
       {/* check for no image */}
       <Image
-        src={`/images/properties/${property.images[0]}`}
+        src={`${property.images[0]}`}
         alt={property.name}
         className="w-full h-auto rounded-t-xl"
         width='0'
