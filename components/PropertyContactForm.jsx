@@ -5,7 +5,6 @@ import { useFormState } from "react-dom";
 import { useSession } from "next-auth/react";
 import addMessage from "@/app/actions/addMessage";
 import { toast } from "react-toastify";
-import { FaPaperPlane } from "react-icons/fa";
 import SubmitMessageButton from "./SubmitMessageButton";
 
 const PropertyContactForm = ({ property }) => {
